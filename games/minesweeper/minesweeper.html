@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper - Online Game Hub</title>
+    <link rel="stylesheet" href="../../styles/game-common.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <button class="back-btn" onclick="goHome()">🏠 Home</button>
+            <h1>💣 Minesweeper</h1>
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="label">Score:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Mines:</span>
+                    <span id="mines-count">10</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Time:</span>
+                    <span id="timer">00:00</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-controls">
+            <button class="control-btn" onclick="startNewGame()">New Game</button>
+            <select id="difficulty" onchange="changeDifficulty()">
+                <option value="easy">Easy (9x9, 10 mines)</option>
+                <option value="medium">Medium (16x16, 40 mines)</option>
+                <option value="hard">Hard (30x16, 99 mines)</option>
+            </select>
+        </div>
+
+        <div class="game-board-container">
+            <div id="game-board"></div>
+        </div>
+
+        <div class="game-status" id="game-status">
+            Click on cells to reveal them. Right-click to flag mines!
+        </div>
+
+        <div class="mobile-controls">
+            <button class="mobile-btn" id="reveal-mode">👆 Reveal Mode</button>
+            <button class="mobile-btn" id="flag-mode">🚩 Flag Mode</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

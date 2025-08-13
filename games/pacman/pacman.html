@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacman - Online Game Hub</title>
+    <link rel="stylesheet" href="../../styles/game-common.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <button class="back-btn" onclick="goHome()">🏠 Home</button>
+            <h1>👻 Pacman</h1>
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="label">Score:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Lives:</span>
+                    <span id="lives">3</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Level:</span>
+                    <span id="level">1</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-controls">
+            <button class="control-btn" onclick="startNewGame()">New Game</button>
+            <button class="control-btn" onclick="togglePause()">Pause</button>
+        </div>
+
+        <div class="game-board-container">
+            <canvas id="game-canvas" width="600" height="600"></canvas>
+        </div>
+
+        <div class="game-status" id="game-status">
+            Use arrow keys to move Pacman. Collect all dots and avoid ghosts!
+        </div>
+
+        <div class="controls-help">
+            <p>🎮 Controls: ↑ ↓ ← → Arrow Keys | Space: Pause</p>
+        </div>
+
+        <div class="mobile-controls">
+            <div class="dpad">
+                <button class="dpad-btn" id="up">↑</button>
+                <div class="dpad-middle">
+                    <button class="dpad-btn" id="left">←</button>
+                    <button class="dpad-btn" id="right">→</button>
+                </div>
+                <button class="dpad-btn" id="down">↓</button>
+            </div>
+            <button class="mobile-btn" id="pause-btn">⏸️ Pause</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
